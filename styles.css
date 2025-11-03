@@ -1,7 +1,9 @@
 body {
-  font-family: Arial, sans-serif;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
   margin: 20px;
   line-height: 1.6;
+  color: rgb(27, 121, 27);
+  background-color: rgb(145, 160, 121);
 }
 
 #product-container {
@@ -20,7 +22,7 @@ body {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 10px;
-  background: #f4f4f4;
+  background: #8b3030;
   padding: 8px;
   border-radius: 6px;
 }
